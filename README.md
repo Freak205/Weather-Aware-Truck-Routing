@@ -16,6 +16,8 @@ No API keys: [Photon](https://photon.komoot.io) (geocoding),
 [Valhalla](https://valhalla1.openstreetmap.de) (truck routing),
 [Open-Meteo](https://open-meteo.com) (weather), [OpenFreeMap](https://openfreemap.org) (tiles).
 
+
+live deployed on - https://weather-aware-truck-routing-flame-delta.vercel.app/
 ## Run locally
 
 Needs Python 3.12+ and Node 22+. In one PowerShell window:

@@ -13,6 +13,11 @@ ALLOWED_HOSTS = [
     for host in os.environ.get("ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
     if host.strip()
 ]
+# Vercel sets these: the deployment, branch and production domains.
+if os.environ.get("VERCEL"):
+    ALLOWED_HOSTS.append(".vercel.app")
+    if domain := os.environ.get("VERCEL_PROJECT_PRODUCTION_URL"):
+        ALLOWED_HOSTS.append(domain)  # may be a custom domain
 
 INSTALLED_APPS = ["planner"]
 MIDDLEWARE = [
